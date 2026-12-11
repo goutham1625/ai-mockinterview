@@ -1,0 +1,1 @@
+package com.jar.interview.repository; import com.jar.interview.model.*; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface InterviewSessionRepository extends JpaRepository<InterviewSession,Long>{ List<InterviewSession> findByUserOrderByStartedAtDesc(User u); }

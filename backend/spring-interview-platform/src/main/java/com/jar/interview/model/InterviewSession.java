@@ -1,0 +1,3 @@
+package com.jar.interview.model;
+import jakarta.persistence.*; import lombok.*; import java.time.*; import java.util.*;
+@Entity @Getter @Setter @NoArgsConstructor public class InterviewSession { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @ManyToOne(optional=false) private User user; @Enumerated(EnumType.STRING) private InterviewType type; private String role; private Integer score; private LocalDateTime startedAt=LocalDateTime.now(); private LocalDateTime completedAt; @OneToMany(mappedBy="session",cascade=CascadeType.ALL) private List<InterviewQuestion> questions=new ArrayList<>(); }

@@ -1,0 +1,1 @@
+package com.jar.interview.repository; import com.jar.interview.model.*; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface InterviewQuestionRepository extends JpaRepository<InterviewQuestion,Long>{ long countBySession(InterviewSession session); List<InterviewQuestion> findBySessionOrderByPositionAsc(InterviewSession session); }

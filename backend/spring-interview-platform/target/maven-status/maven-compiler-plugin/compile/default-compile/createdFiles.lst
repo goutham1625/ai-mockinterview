@@ -1,0 +1,16 @@
+com\jar\interview\repository\InterviewQuestionRepository.class
+com\jar\interview\config\SecurityConfig.class
+com\jar\interview\repository\UserPerformanceRepository.class
+com\jar\interview\model\User.class
+com\jar\interview\controller\InterviewApiController.class
+com\jar\interview\controller\AuthController.class
+com\jar\interview\model\InterviewQuestion.class
+com\jar\interview\model\InterviewType.class
+com\jar\interview\repository\UserRepository.class
+com\jar\interview\model\InterviewSession.class
+com\jar\interview\model\UserPerformance.class
+com\jar\interview\controller\PageController.class
+com\jar\interview\service\CurrentUserService.class
+com\jar\interview\repository\InterviewSessionRepository.class
+com\jar\interview\service\OpenAiService.class
+com\jar\interview\InterviewApplication.class

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+uploads/
+coverage/
+*.log
+.DS_Store
+.npm-cache/
+.postgres-data/
+.agents/
+output/
+tools/
+Deep_Learning_Transfer_Learning_Cardiology_Review*
